@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élémentaire — Terra</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+.theme-terre {
+    background: #0e0a04;
+    color: #d4c49a;
+}
+
+.theme-terre { 
+    --accent: rgba(100,75,30,0.35); 
+    --glow: rgba(80,55,10,0.5); 
+    --card-bg: rgba(30,20,5,0.6); 
+    --shimmer: rgba(180,140,60,0.06); 
+    --text-glow: rgba(200,160,80,0.5); 
+}
+
+.theme-terre .card-element {
+     border-color: rgba(160,120,50,0.3); 
+    }
+
+.theme-terre .card-element h1 { 
+    color: #c8a850; 
+}
+
+.theme-terre .card-element p { 
+    color: #c4b48a;
+    text-align: left;
+}
+
+.espace {
+    position: relative;
+    width: 40px;
+    height: 10px;
+    border: 3px solid transparent;
+    border-radius: 3px;
+}
+
+.theme-terre::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+        radial-gradient(ellipse 80% 60% at 20% 80%, rgba(60,35,8,0.6) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 40% at 80% 20%, rgba(40,28,6,0.4) 0%, transparent 55%);
+ animation: firePulse 3s ease-in-out infinite alternate;
+}
+
+@keyframes firePulse {
+    from { 
+        opacity: 0.7; 
+    }
+
+    to   { 
+        opacity: 1; 
+    }
+}
+
+@media (max-width: 624px) {
+    nav a { 
+        font-size: 0.55rem; 
+        padding: 7px 12px; 
+    }
+
+    footer {
+        position: relative;
+        top: 50px;
+        left: 0;
+    }
+}
+
+
+
+    </style>
+</head>
+<body class="theme-terre">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="terre.html">Terra</a></li>
+                <li><a href="eau.html">Aqua</a></li>
+                <li><a href="feu.html">Ignis</a></li>
+                <li><a href="air.html">Ventus</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="card-element">
+            <h1>Terra : La Force de la Terre</h1>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;La Terre représente la stabilité, 
+                les forêts anciennes et les montagnes majestueuses qui soutiennent le monde depuis l'aube des temps.</p>
+<div class="espace"></div>    
+            <p>&nbsp;&nbsp;&nbsp;Le signe de Terre est un élément dur, stable et solide. 
+                Il s’exprime dans tout ce qui est figé, dense, obscur ou encore fixe.</p>
+<div class="espace"></div>   
+            <p>&nbsp;&nbsp;&nbsp;A l’opposé de l’Air, cet élément représente tout ce qui est palpable et physique.</p>
+<div class="espace"></div>   
+            <p>&nbsp;&nbsp;&nbsp;C’est à partir de l’élément Terre qu’une vie peut s’épanouir.
+                 C’est par exemple le cas d’une plante dont la Terre se concrétise par les racines.</p>
+<div class="espace"></div>   
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;D’ailleurs, au sens propre, la Terre est notre planète. 
+                C’est elle qui nous permet d’avoir un refuge, de la nourriture, et tout ce dont nous avons besoin.</p>
+        </div>
+    </main>
+    <footer>
+        <p>© 2026 — Mon Deuxième Projet HTML/CSS</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élémentaire — Ventus</title>
+    <link rel="stylesheet" href="style.css">
+<style>
+    .theme-air {
+    background: #05090f;
+    color: #d8eeff;
+}
+.theme-air { 
+    --accent: rgba(100,160,230,0.2); 
+    --glow: rgba(80,160,255,0.3); 
+    --card-bg: rgba(10,30,60,0.4); 
+    --shimmer: rgba(180,220,255,0.07); 
+    --text-glow: rgba(160,210,255,0.5); 
+}
+
+.theme-air .card-element { 
+    border-color: rgba(120,180,255,0.25);
+}
+
+.theme-air .card-element h1 { 
+    color: #bfdfff;
+}
+
+.theme-air .card-element p { 
+    color: #c8dff5;
+    text-align: left; 
+}
+.theme-air::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+        radial-gradient(ellipse 100% 70% at 50% 0%, rgba(40,80,160,0.5) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 50% at 80% 100%, rgba(20,50,120,0.3) 0%, transparent 55%);
+    animation: airDrift 10s ease-in-out infinite alternate;
+}
+
+.espace {
+    position: relative;
+    width: 40px;
+    height: 10px;
+    border: 3px solid transparent;
+    border-radius: 3px;
+}
+
+@keyframes airDrift {
+    from { 
+        transform: translateX(-10px); 
+    }
+
+    to   { 
+        transform: translateX(10px); 
+    }
+}
+
+
+@media (max-width: 624px) {
+    nav a { 
+        font-size: 0.55rem; 
+        padding: 7px 12px; 
+    }
+
+    footer {
+        position: relative;
+        top: 50px;
+        left: 0;
+    }
+}
+
+</style>
+
+</head>
+<body class="theme-air">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="terre.html">Terra</a></li>
+                <li><a href="eau.html">Aqua</a></li>
+                <li><a href="feu.html">Ignis</a></li>
+                <li><a href="air.html">Ventus</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="card-element">
+            <h1>Ventus : La Légèreté de l'Air</h1>
+            
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Léger, invisible et présent partout, l’Air est un élément qui relie tout, objets et êtres humains.
+                 Plus concrètement, il apporte l’oxygène dont nous avons besoin pour vivre,
+                 mais également les substances nocives qui peuvent nous faire du mal comme les agents pathogènes.</p>
+<div class="espace"></div>
+            <p>&nbsp;&nbsp;&nbsp;D’après la théorie aristotélicienne, l’Air est un élément défini comme chaud et humide. 
+                Au même titre que l’élément Eau, il est tout le temps en mouvement.</p>
+<div class="espace"></div>
+            <p>&nbsp;&nbsp;&nbsp;Dans l’univers du végétal, c’est l’air qui permet aux feuilles de se transformer en fleurs ; tandis que chez les êtres humains, 
+                cet élément est associé à tout ce qui est non-physique, notamment les pensées et les humeurs.</p>
+<div class="espace"></div>
+            <p>&nbsp;&nbsp;&nbsp;Il est également lié au sang qui, lui aussi, est considéré comme chaud et humide. 
+                Les personnes que l’on juge sanguines ont donc souvent un excès d’Air.</p>
+<div class="espace"></div>
+            <p>&nbsp;&nbsp;&nbsp;En astrologie, l’Air est un élément qui symbolise la communication et qui favorise, 
+                ainsi, les contacts et les échanges. Les signes astrologiques régis par cet élément, à savoir, le Gémeaux, 
+                la Balance et le Verseau sont considérés comme les plus communicatifs.</p>
+<div class="espace"></div>
+            <p>&nbsp;&nbsp;&nbsp;Les signes d’Air sont également des êtres intellectuels qui ont souvent 
+                tendance à théoriser le monde qui les entoure.
+                 Ces signes sont également doués pour trouver un raisonnement logique.</p>
+<div class="espace"></div>                 
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;Pour conclure, l'Air représente la liberté, le souffle de la vie et les vents invisibles qui 
+                parcourent le monde en portant les nuages vers l'horizon.</p>
+
+
+        </div>
+    </main>
+    <footer>
+        <p>© 2026 — Mon Deuxième Projet HTML/CSS</p>
+    </footer>
+</body>
+</html>

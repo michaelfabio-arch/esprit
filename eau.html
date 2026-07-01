@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élémentaire — Aqua</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .theme-eau {
+    background: #020c18;
+    color: #c0e4f8;
+}
+.theme-eau { 
+    --accent: rgba(30,100,160,0.35);
+    --glow: rgba(20,80,180,0.5); 
+    --card-bg: rgba(5,20,50,0.55); 
+    --shimmer: rgba(100,180,255,0.07); 
+    --text-glow: rgba(100,200,255,0.5); 
+}
+
+.theme-eau .card-element { 
+    border-color: rgba(60,150,220,0.3); 
+}
+
+.theme-eau .card-element h1 { 
+    color: #7dd4fc; 
+}
+
+.theme-eau .card-element p { 
+    color: #a8d8f0; 
+    text-align: left;
+}
+
+.theme-eau::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+        radial-gradient(ellipse 90% 50% at 50% 100%, rgba(0,50,120,0.7) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 60% at 80% 0%, rgba(0,30,80,0.4) 0%, transparent 55%);
+    animation: waterPulse 8s ease-in-out infinite alternate;
+}
+
+.espace {
+    position: relative;
+    width: 40px;
+    height: 10px;
+    border: 3px solid transparent;
+    border-radius: 3px;
+}
+@keyframes waterPulse {
+    from { 
+        opacity: 0.7; 
+    }
+
+    to   { 
+        opacity: 1; 
+    }
+
+}
+
+@media (max-width: 624px) {
+    nav a { 
+        font-size: 0.55rem; 
+        padding: 7px 12px; 
+    }
+
+    footer {
+        position: relative;
+        top: 50px;
+        left: 0;
+    }
+}
+    </style>
+</head>
+<body class="theme-eau">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="terre.html">Terra</a></li>
+                <li><a href="eau.html">Aqua</a></li>
+                <li><a href="feu.html">Ignis</a></li>
+                <li><a href="air.html">Ventus</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="card-element">
+            <h1>Aqua : La Fluidité de l'Eau</h1>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;L'Eau représente la vie, le mouvement perpétuel des rivières et la profondeur mystérieuse des océans qui couvrent notre monde.</p>
+<div class="espace"></div>            
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;L’Eau est la principale source de vie dans le monde, 
+               son absence induit irrémédiablement un déséquilibre. 
+               Froide et humide, elle peut tout aussi être purifiante que destructrice.</p>
+<div class="espace"></div>
+            <p>&nbsp;&nbsp;&nbsp;Dans l’univers de l’astrologie, l’Eau symbolise l’émotion et les sentiments. 
+             C’est pourquoi les trois signes d’Eau tels que le Cancer, 
+             le Scorpion et le Poisson se montrent sensibles, chaleureux et empathiques.</p>
+<div class="espace"></div>
+            <p>&nbsp;&nbsp;&nbsp;Ce deuxième élément qui compose la planète développe également la créativité et l’imagination d’un être humain. 
+             Ces deux aspects sont, d’ailleurs, très développés chez les natifs du signe d’Eau, 
+             au même titre que l’hypersensibilité et la vulnérabilité.</p>
+<div class="espace"></div>
+             <p>&nbsp;&nbsp;&nbsp;Pour conclure, si le Feu symbolise l’impulsivité et l’ambition ; l’Eau, elle, incarne la douceur, 
+                le calme et la tranquillité. Bien qu’elle soit jugée moins utile par certains, 
+                l’eau est d’une importance capitale, 
+                puisqu’elle est tout le temps en action pour apporter de l’équilibre.</p>
+
+        </div>
+    </main>
+    <footer>
+        <p>© 2026 — Mon Deuxième Projet HTML/CSS</p>
+    </footer>
+</body>
+</html>

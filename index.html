@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élémentaire — Accueil</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+@media (max-width: 624px) {
+    nav a { 
+        font-size: 0.55rem; 
+        padding: 7px 12px; 
+    }
+
+    footer {
+        position: relative;
+        top: 1730px;
+        left: 0;
+    }
+}
+    </style>
+</head>
+<body class="theme-esprit">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="hello">Accueil</a></li>
+                <li><a href="terre.html">Terra</a></li>
+                <li><a href="eau.html">Aqua</a></li>
+                <li><a href="feu.html">Ignis</a></li>
+                <li><a href="air.html">Ventus</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="sec_1">
+        <h1 style="font-size: 60px; position: relative; top: 22px;">BIENVENUE </h1><br>
+            <span style="font-size: 40px; position: relative; top: 32px;">sur le site Web</span><br> 
+    <h1 style="font-size: 80px; position: relative; top: 50px;"><span id="typed-text"></span><span class="typed-cursor">|</span></h1>
+    <p style="font-size: 36px; position: relative; top: 80px;">Explorez les quatres forces de la nature <br>
+        qui régissent notre monde.</p>
+   <div class="boutton">
+        <a href=""><i class="fa-duotone fa-regular fa-wind"></i></a>
+        <a href=""><i class="fa-duotone fa-solid fa-fire-flame-curved"></i></a>
+        <a href=""><i class="fa-solid fa-water"></i></a>
+        <a href=""><i class="fa-duotone fa-solid fa-mound"></i></a>
+
+   </div> 
+
+
+    </main>
+    <main class="element">
+        <h1 class="hero-title">Élémentaire</h1>
+        <p class="hero-sub">Explorez les quatres forces de la nature qui régissent notre monde.</p>
+        <div class="elements-grid">
+            <a href="terre.html" id="one" class="elem-card">
+                <span class="elem-img"><img src="" alt=""></span>
+                <span class="elem-name">Terra</span>
+            </a>
+            <a href="eau.html" class="elem-card" id="two">
+                 <span class="elem-img"><img src="" alt=""></span>
+                <span class="elem-name">Aqua</span>
+            </a>
+            <a href="feu.html" class="elem-card" id="three">
+                <span class="elem-img"><img src="" alt=""></span>
+                <span class="elem-name">Ignis</span>
+            </a>
+            <a href="air.html" class="elem-card" id="four">
+                 <span class="elem-img"><img src="" alt=""></span>
+                <span class="elem-name">Ventus</span>
+            </a>
+        </div>
+    </main>
+    <footer>
+        <p>© 2026 — Mon Deuxième Projet HTML/CSS</p>
+    </footer>
+
+    <script>
+        const words = ["ASTRO-ELMT", "Savoir", "Element", "Futur", "Destin"];
+let wi = 0, ci = 0, del = false;
+function typeLoop() {
+  const el = document.getElementById('typed-text');
+  const w = words[wi];
+  if (!del) {
+    el.textContent = w.slice(0, ++ci);
+    if (ci === w.length) { del = true; setTimeout(typeLoop, 1800); return; }
+  } else {
+    el.textContent = w.slice(0, --ci);
+    if (ci === 0) { del = false; wi = (wi+1)%words.length; }
+  }
+  setTimeout(typeLoop, del ? 60 : 100);
+}
+typeLoop();
+    </script>
+</body>
+</html>

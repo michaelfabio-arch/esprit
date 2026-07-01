@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élémentaire — Ignis</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .theme-feu {
+    background: #0c0300;
+    color: #ffd090;
+}
+.theme-feu { 
+    --accent: rgba(200,50,0,0.35); 
+    --glow: rgba(220,60,0,0.6); 
+    --card-bg: rgba(60,10,0,0.55); 
+    --shimmer: rgba(255,140,0,0.08); 
+    --text-glow: rgba(255,160,0,0.6); 
+}
+
+.theme-feu .card-element { 
+    border-color: rgba(200,60,0,0.4); 
+}
+
+.theme-feu .card-element h1 { 
+    color: #ffb703; 
+    text-shadow: 0 0 20px rgba(255,150,0,0.8); 
+}
+
+.theme-feu .card-element p { 
+    color: #ffc97a;
+    text-align: left;
+}
+
+.espace {
+    position: relative;
+    width: 40px;
+    height: 10px;
+    border: 3px solid transparent;
+    border-radius: 3px;
+}
+
+.theme-feu::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+        radial-gradient(ellipse 80% 60% at 50% 100%, rgba(180,30,0,0.65) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(220,80,0,0.3) 0%, transparent 55%);
+    animation: firePulse 3s ease-in-out infinite alternate;
+}
+
+@keyframes firePulse {
+    from { 
+        opacity: 0.7; 
+    }
+
+    to   { 
+        opacity: 1; 
+    }
+}
+
+@media (max-width: 624px) {
+    nav a { 
+        font-size: 0.55rem; 
+        padding: 7px 12px; 
+    }
+
+    footer {
+        position: relative;
+        top: 50px;
+        left: 0;
+    }
+}
+
+
+    </style>
+</head>
+<body class="theme-feu">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="terre.html">Terra</a></li>
+                <li><a href="eau.html">Aqua</a></li>
+                <li><a href="feu.html">Ignis</a></li>
+                <li><a href="air.html">Ventus</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="card-element">
+            <h1>Ignis : L'Énergie du Feu</h1>
+            
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                L’élément Feu se présente comme le symbole de courage et de l’énergie. Sans feu,
+                 difficile d’avoir de la chaleur et, avec le froid uniquement, impossible de développer la vie.<br></p>
+            <div class="espace"></div>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;Chez les êtres humains, le feu se manifeste par l’action et l’enthousiasme. 
+                Il révèle, en effet, le côté courageux et ambitieux d’une personne.<br></p>
+            <div class="espace"></div>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;
+            Le Feu se présente comme la petite voix qui nous pousse à agir, à traverser avec force et courage les épreuves les plus difficiles de la vie. 
+            C’est l’élément qui incarne le dynamisme incoercible et la forte ambition en nous. <br></p>
+            <div class="espace"></div>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;
+            Ce qui explique le dynamisme, l’enthousiasme et la fougue des trois signes de Feu, à savoir le Lion, le Sagittaire et le Bélier. 
+            C’est, en effet, l’énergie apportée par le Feu qui fait ressortir les qualités des natifs de ces signes astrologiques. <br></p>
+            <div class="espace"></div>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;
+            Si vous êtes né sous l’un de ces 3 signes du zodiaque, 
+            rappelez-vous que c’est votre élément qui vous apporte de la volonté et qui développe l’esprit vif en vous. <br></p>
+            <div class="espace"></div>
+           <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Pour conclure, le Feu représente la passion, l'action et la chaleur destructrice mais 
+            aussi créatrice qui transforme et renouvelle l'univers.</p>
+
+        </div>
+    </main>
+    <footer>
+        <p>© 2026 — Mon Deuxième Projet HTML/CSS</p>
+    </footer>
+</body>
+</html>
